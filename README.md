@@ -20,71 +20,69 @@
 
 </div>
 
-<br />
+---
 
-<!-- ABOUT SECTION (Clean 2-Column Layout with FontAwesome SVG Icons) -->
-<table width="100%" style="border-collapse: collapse; border: none;">
-  <tr>
-    <td width="55%" valign="top" style="border: none; padding-right: 20px;">
-      <h3>
-        <img src="https://api.iconify.design/fa6-solid/user-astronaut.svg?color=%230096C7" width="18" height="18" align="absmiddle" /> &nbsp;About Me
-      </h3>
-      <p>
-        <img src="https://api.iconify.design/fa6-solid/graduation-cap.svg?color=%2300B4D8" width="15" height="15" align="absmiddle" /> &nbsp;<b>Education:</b> FPT University
-      </p>
-      <p>
-        <img src="https://api.iconify.design/fa6-solid/code.svg?color=%2300B4D8" width="15" height="15" align="absmiddle" /> &nbsp;<b>Focus:</b> Full-stack Web Development & DevOps fundamentals.
-      </p>
-      <p>
-        <img src="https://api.iconify.design/fa6-solid/envelope.svg?color=%2300B4D8" width="15" height="15" align="absmiddle" /> &nbsp;<b>Contact:</b> <a href="mailto:hieudaykhongso@gmail.com">hieudaykhongso@gmail.com</a>
-      </p>
-    </td>
-    <td width="45%" valign="middle" align="center" style="border: none;">
-      <img src="https://github-profile-trophy.vercel.app/?username=hieudaykhongsau&theme=onestar&no-bg=true&no-frame=true&column=3&row=2&margin-w=6" width="100%" />
-    </td>
-  </tr>
-</table>
+<!-- ABOUT SECTION (Centered, outside table layout) -->
+<div align="center">
+  <h3>
+    <img src="https://api.iconify.design/fa6-solid/user-astronaut.svg?color=%230096C7" width="18" height="18" align="absmiddle" /> &nbsp;About Me
+  </h3>
+  <p>
+    <img src="https://api.iconify.design/fa6-solid/graduation-cap.svg?color=%2300B4D8" width="15" height="15" align="absmiddle" /> &nbsp;<b>Education:</b> FPT University
+  </p>
+  <p>
+    <img src="https://api.iconify.design/fa6-solid/code.svg?color=%2300B4D8" width="15" height="15" align="absmiddle" /> &nbsp;<b>Focus:</b> Full-stack Web Development &amp; DevOps fundamentals.
+  </p>
+  <p>
+    <img src="https://api.iconify.design/fa6-solid/envelope.svg?color=%2300B4D8" width="15" height="15" align="absmiddle" /> &nbsp;<b>Contact:</b> <a href="mailto:hieudaykhongso@gmail.com">hieudaykhongso@gmail.com</a>
+  </p>
+  <p>
+    <img src="https://github-profile-trophy.vercel.app/?username=hieudaykhongsau&theme=onestar&no-bg=true&no-frame=true&column=3&row=2&margin-w=6" width="65%" alt="GitHub Trophies" />
+  </p>
+</div>
 
-<br />
+---
 
-<!-- TECH STACK (Unified Ocean Blue Palette & Flat-Square Style) -->
-<h3>
-  <img src="https://api.iconify.design/fa6-solid/layer-group.svg?color=%230096C7" width="18" height="18" align="absmiddle" /> &nbsp;Tech Stack
-</h3>
+<!-- TECH STACK (Centered & Unified Ocean Blue Palette) -->
+<div align="center">
+  <h3>
+    <img src="https://api.iconify.design/fa6-solid/layer-group.svg?color=%230096C7" width="18" height="18" align="absmiddle" /> &nbsp;Tech Stack
+  </h3>
 
-<table width="100%" style="border-collapse: collapse;">
-  <tr>
-    <td width="25%"><b>Backend & Core</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Java-023E8A?style=flat-square&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/badge/Spring_Boot-0077B6?style=flat-square&logo=spring&logoColor=white" />
-      <img src="https://img.shields.io/badge/C%23-0096C7?style=flat-square&logo=csharp&logoColor=white" />
-      <img src="https://img.shields.io/badge/NestJS-023E8A?style=flat-square&logo=nestjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-0096C7?style=flat-square&logo=typescript&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/JavaScript-023E8A?style=flat-square&logo=javascript&logoColor=white" />
-      <img src="https://img.shields.io/badge/React-0077B6?style=flat-square&logo=react&logoColor=white" />
-      <img src="https://img.shields.io/badge/HTML5-0096C7?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-00B4D8?style=flat-square&logo=css3&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Database & DevOps</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-023E8A?style=flat-square&logo=docker&logoColor=white" />
-      <img src="https://img.shields.io/badge/Redis-0077B6?style=flat-square&logo=redis&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-0096C7?style=flat-square&logo=mysql&logoColor=white" />
-      <img src="https://img.shields.io/badge/SQL_Server-00B4D8?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
-      <img src="https://img.shields.io/badge/Maven-48CAE4?style=flat-square&logo=apachemaven&logoColor=03045E" />
-    </td>
-  </tr>
-</table>
+  <table align="center">
+    <tr>
+      <td align="center"><b>Backend &amp; Core</b></td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Java-023E8A?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot-0077B6?style=flat-square&logo=spring&logoColor=white" />
+        <img src="https://img.shields.io/badge/C%23-0096C7?style=flat-square&logo=csharp&logoColor=white" />
+        <img src="https://img.shields.io/badge/NestJS-023E8A?style=flat-square&logo=nestjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-0096C7?style=flat-square&logo=typescript&logoColor=white" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Frontend</b></td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/JavaScript-023E8A?style=flat-square&logo=javascript&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-0077B6?style=flat-square&logo=react&logoColor=white" />
+        <img src="https://img.shields.io/badge/HTML5-0096C7?style=flat-square&logo=html5&logoColor=white" />
+        <img src="https://img.shields.io/badge/CSS3-00B4D8?style=flat-square&logo=css3&logoColor=white" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center"><b>Database &amp; DevOps</b></td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Docker-023E8A?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Redis-0077B6?style=flat-square&logo=redis&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-0096C7?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQL_Server-00B4D8?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+        <img src="https://img.shields.io/badge/Maven-48CAE4?style=flat-square&logo=apachemaven&logoColor=03045E" />
+      </td>
+    </tr>
+  </table>
+</div>
 
-<br />
+---
 
 <!-- GITHUB ANALYTICS (Synced with Ocean Blue & Transparent Backgrounds) -->
 <h3>
@@ -106,7 +104,7 @@
   </p>
 </div>
 
-<br />
+---
 
 <!-- CONTRIBUTION SNAKE -->
 <h3>
@@ -121,7 +119,7 @@
   </picture>
 </div>
 
-<br />
+---
 
 <!-- Minimalist Footer -->
 <div align="center">
